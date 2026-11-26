@@ -1,5 +1,16 @@
 # Homebrew tap
 
+Install [PullView](https://github.com/philippgerard/pullview), a menu bar app
+for your GitHub pull requests with merge queue, stack and CI check status:
+
+```sh
+brew install --cask philippgerard/tap/pullview
+```
+
+PullView releases are signed and notarized. `scripts/release.sh` in the
+PullView repository publishes a release and bumps `Casks/pullview.rb` here.
+The update workflow and checks below cover Filen Menubar only.
+
 Install [Filen Menubar](https://github.com/philippgerard/filen-menubar), a native
 menu bar app for Filen cloud sync:
 
