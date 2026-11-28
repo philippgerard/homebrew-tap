@@ -1,6 +1,6 @@
 cask "filen-menubar" do
-  version "0.1.37"
-  sha256 "79d9a2a87a9ef6acf8e48791035f7ab17dacdd02113afc8eec6191d070fbd88d"
+  version "0.1.38"
+  sha256 "73dff979ee159a8d15698403d1c38ad9b7a57f504c39f4a8b325b18ba8726124"
 
   url "https://github.com/philippgerard/filen-menubar/releases/download/v#{version}/Filen.Menubar_#{version}_aarch64.dmg"
   name "Filen Menubar"
