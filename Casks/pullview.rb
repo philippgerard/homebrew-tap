@@ -1,6 +1,6 @@
 cask "pullview" do
-  version "0.2.0"
-  sha256 "6c57c2007f6b5b6e885fea036d5fe8e23c0813e82ab9518f16619830a9e76c13"
+  version "0.3.0"
+  sha256 "480c4186e9b59d5982074050615ee7c488d4168c7c5a8b5de2a2ee70a842f496"
 
   url "https://github.com/philippgerard/pullview/releases/download/v#{version}/PullView-#{version}.zip"
   name "PullView"
@@ -12,6 +12,7 @@ cask "pullview" do
     strategy :github_latest
   end
 
+  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "PullView.app"
