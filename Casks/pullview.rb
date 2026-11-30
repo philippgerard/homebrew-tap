@@ -1,6 +1,6 @@
 cask "pullview" do
-  version "0.3.1"
-  sha256 "0f46435471c3c770d219ccf29ae7f9990e00b8b71a43fe9ed7997e21432c6e1b"
+  version "0.3.2"
+  sha256 "2c26e35cd1b8b141186121efdad105abc30e7d3cb2ae94abe1589360296cd545"
 
   url "https://github.com/philippgerard/pullview/releases/download/v#{version}/PullView-#{version}.zip"
   name "PullView"
